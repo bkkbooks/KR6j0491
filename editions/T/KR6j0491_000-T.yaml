@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0491/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 訶利帝母真言經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1261.xml
+    old_id: T21n1261
+hash: sha256:b0e89b9b2c1b612b3e37f31257dc03daa51bee25f28f5e668d88c46e0cc18ccb

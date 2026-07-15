@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0491/v1
 canonical_location: https://kanripo.org/bkk/KR6j0491/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 訶利帝母真言經
   identifiers:
@@ -34,10 +34,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0491_000.yaml, hash: 'sha256:b0e89b9b2c1b612b3e37f31257dc03daa51bee25f28f5e668d88c46e0cc18ccb'}
-  - {seq: 1, filename: KR6j0491_001.yaml, hash: 'sha256:d816e171d93d046a0576c5de683f327223957630c9c91658fcb4e1e96e8d132e'}
+  - {seq: 1, filename: KR6j0491_001.yaml, hash: 'sha256:b5afc9bf27d2b2b0d1c92fc0ea422b111a43693ef957597dbe61823f4e97ff52'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0491_000.markers.yaml, hash: 'sha256:b2105fe9451655125413f54711541663fbda9769fe7aa6678d53c84b23e475c3'}
-  - {seq: 1, role: markers, filename: assets/KR6j0491_001.markers.yaml, hash: 'sha256:78e1ad03f3dff238cafbdd0aa96a41593eaf814518431c7e5a8e50cac50d11aa'}
+  - {seq: 1, role: markers, filename: assets/KR6j0491_001.markers.yaml, hash: 'sha256:23e6e2eb1c94b606022f56db7ff862428b86433fabbef18abbe3379015e5da93'}
 table_of_contents:
 - ref:
     seq: 1
@@ -49,4 +49,7 @@ table_of_contents:
   label: 訶利帝母真言經
   type: juan
   level: 1
-hash: sha256:94dd1514e2d3e7244671e28350b86e0200ad7ce3f77961da487de3cee01056ce
+hash: sha256:e223dc392b6b2aab9218b1fab5225400a12ad64b92cbd16260b2ada9760f6dd8
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
